@@ -1,0 +1,82 @@
+[
+  {
+    "key": "realistic_cinematic",
+    "prompt": "photorealistic, cinematic lighting, dramatic composition, film grain, high quality, 4k"
+  },
+  {
+    "key": "anime",
+    "prompt": "anime style, vibrant colors, Studio Ghibli aesthetic, cel shaded, detailed illustration"
+  },
+  {
+    "key": "cyberpunk",
+    "prompt": "cyberpunk aesthetic, neon lights, futuristic cityscape, dark atmosphere, high contrast"
+  },
+  {
+    "key": "oil_painting",
+    "prompt": "oil painting, impressionist style, soft brushstrokes, artistic, painterly effect"
+  },
+  {
+    "key": "minimalism",
+    "prompt": "minimalist, clean lines, pastel colors, simple composition, modern aesthetic"
+  },
+  {
+    "key": "retro_80s",
+    "prompt": "1980s aesthetic, vintage VHS quality, retro colors, synthwave vibes, nostalgic film look"
+  },
+  {
+    "key": "noir",
+    "prompt": "film noir style, black and white, high contrast, dramatic shadows, moody lighting, detective aesthetic"
+  },
+  {
+    "key": "pixel_art",
+    "prompt": "pixel art, 16-bit style, retro gaming aesthetic, pixelated, vibrant colors, nostalgic"
+  },
+  {
+    "key": "watercolor",
+    "prompt": "watercolor painting, soft colors, artistic blur, transparent layers, delicate texture"
+  },
+  {
+    "key": "marvel_comic",
+    "prompt": "comic book style, bold outlines, halftone shading, dynamic action, superhero aesthetic, vibrant colors"
+  },
+  {
+    "key": "steampunk",
+    "prompt": "steampunk aesthetic, Victorian era, brass mechanisms, gears and cogs, industrial, vintage machinery"
+  },
+  {
+    "key": "fantasy",
+    "prompt": "fantasy art, magical atmosphere, epic landscape, mystical lighting, detailed environment, heroic composition"
+  },
+  {
+    "key": "horror",
+    "prompt": "horror aesthetic, dark atmosphere, eerie lighting, unsettling mood, dramatic shadows, suspenseful"
+  },
+  {
+    "key": "sci_fi",
+    "prompt": "sci-fi aesthetic, futuristic technology, space opera, advanced civilization, metallic surfaces, holographic elements"
+  },
+  {
+    "key": "pastel_dream",
+    "prompt": "dreamy pastel colors, soft focus, ethereal atmosphere, gentle lighting, whimsical, romantic"
+  },
+  {
+    "key": "graffiti",
+    "prompt": "street art style, graffiti aesthetic, urban culture, spray paint effect, bold colors, expressive"
+  },
+  {
+    "key": "noir_cyberpunk",
+    "prompt": "dark cyberpunk, noir aesthetic, rain-soaked streets, neon reflections, moody atmosphere, futuristic detective"
+  },
+  {
+    "key": "vintage_postcard",
+    "prompt": "vintage postcard style, retro colors, nostalgic atmosphere, aged paper texture, classic composition"
+  },
+  {
+    "key": "disney_classic",
+    "prompt": "classic Disney animation style, hand-drawn aesthetic, vibrant colors, expressive characters, magical atmosphere"
+  },
+  {
+    "key": "documentary",
+    "prompt": "documentary photography style, natural lighting, authentic moment, journalistic, real-life atmosphere"
+  }
+]
